@@ -122,11 +122,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Tim%20Berners-Lee&quote=What's%20very%20important%20from%20my%20point%20of%20view%20is%20that%20there%20is%20one%20web.%20Anyone%20that%20tries%20to%20chop%20it%20into%20two%20will%20find%20that%20their%20piece%20looks%20very%20boring.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Douglas%20Crockford&quote=JavaScript%20is%20the%20only%20language%20that%20I'm%20aware%20of%20that%20people%20feel%20they%20don't%20need%20to%20learn%20before%20they%20start%20using%20it.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
