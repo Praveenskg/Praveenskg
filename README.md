@@ -127,11 +127,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Donald%20Knuth&quote=The%20problem%20is%20that%20coding%20isn%E2%80%99t%20fun%20if%20all%20you%20can%20do%20is%20call%20things%20out%20of%20a%20library%2C%20if%20you%20can%E2%80%99t%20write%20the%20library%20yourself.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Fred%20Brooks&quote=All%20repairs%20tend%20to%20destroy%20structure%2C%20to%20increase%20the%20entropy%20and%20disorder%20of%20a%20system.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
