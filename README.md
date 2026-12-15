@@ -128,11 +128,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Fred%20Brooks&quote=All%20repairs%20tend%20to%20destroy%20structure%2C%20to%20increase%20the%20entropy%20and%20disorder%20of%20a%20system.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Jan%20L.%20A.%20van%20de%20Snepscheut&quote=In%20theory%2C%20there%20is%20no%20difference%20between%20theory%20and%20practice.%20But%2C%20in%20practice%2C%20there%20is.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
