@@ -129,11 +129,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Jan%20L.%20A.%20van%20de%20Snepscheut&quote=In%20theory%2C%20there%20is%20no%20difference%20between%20theory%20and%20practice.%20But%2C%20in%20practice%2C%20there%20is.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Bill%20Gates&quote=There's%20only%20one%20trick%20in%20software%2C%20and%20that%20is%20using%20a%20piece%20of%20software%20that's%20already%20been%20written.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
