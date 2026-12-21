@@ -131,11 +131,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Richard%20Moore%20(engineer)&quote=The%20difference%20between%20theory%20and%20practice%20is%20that%20in%20theory%2C%20there%20is%20no%20difference%20between%20theory%20and%20practice.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Poul-Henning%20Kamp&quote=Make%20a%20guess%2C%20double%20the%20number%2C%20and%20then%20move%20to%20the%20next%20larger%20unit%20of%20time.%20This%20rule%20scales%20tasks%20in%20a%20very%20interesting%20way%3A%20a%20one-minute%20task%20explodes%20by%20a%20factor%20of%20120%20to%20take%20two%20hours.%20A%20one-hour%20job%20explodes%20by%20%22only%22%20a%20factor%2048%20to%20take%20two%20days%2C%20while%20a%20one-day%20job%20grows%20by%20a%20factor%20of%2014%20to%20take%20two%20weeks.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
