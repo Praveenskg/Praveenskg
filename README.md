@@ -132,11 +132,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Poul-Henning%20Kamp&quote=Make%20a%20guess%2C%20double%20the%20number%2C%20and%20then%20move%20to%20the%20next%20larger%20unit%20of%20time.%20This%20rule%20scales%20tasks%20in%20a%20very%20interesting%20way%3A%20a%20one-minute%20task%20explodes%20by%20a%20factor%20of%20120%20to%20take%20two%20hours.%20A%20one-hour%20job%20explodes%20by%20%22only%22%20a%20factor%2048%20to%20take%20two%20days%2C%20while%20a%20one-day%20job%20grows%20by%20a%20factor%20of%2014%20to%20take%20two%20weeks.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Donald%20Knuth&quote=Beware%20of%20bugs%20in%20the%20above%20code%3B%20I%20have%20only%20proved%20it%20correct%2C%20not%20tried%20it.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
