@@ -134,11 +134,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Ray%20Ozzie&quote=Complexity%20kills.%20It%20sucks%20the%20life%20out%20of%20developers%2C%20it%20makes%20products%20difficult%20to%20plan%2C%20build%20and%20test%2C%20it%20introduces%20security%20challenges%20and%20it%20causes%20end-user%20and%20administrator%20frustration.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Fred%20Brooks&quote=Maintenance%20cost%20is%20strongly%20affected%20by%20the%20number%20of%20users.%20More%20users%20find%20more%20bugs.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
