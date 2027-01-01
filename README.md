@@ -137,11 +137,13 @@ I’m a Full Stack Developer focused on building scalable, high-performance appl
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Danny%20Hillis&quote=The%20magic%20of%20a%20computer%20lies%20in%20its%20ability%20to%20become%20almost%20anything%20you%20can%20imagine%2C%20as%20long%20as%20you%20can%20explain%20exactly%20what%20that%20is.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Ted%20Nelson&quote=The%20good%20news%20about%20computers%20is%20that%20they%20do%20what%20you%20tell%20them%20to%20do.%20The%20bad%20news%20is%20that%20they%20do%20what%20you%20tell%20them%20to%20do.&theme=radical&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
